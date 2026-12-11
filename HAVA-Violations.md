@@ -172,6 +172,8 @@ Earlier, in emails on October 8 and 9, 2026, the clerk wrote: "Ashland County wo
 11. **Jan. 4, 2027.** The proposed hearing decision is due.
 12. **Jan. 13, 2027.** The Commission has until this date to take action on the proposed decision.
 
+**Complainant's public account of the hearing.** On December 10, 2026, the complainant, Peter Bernegger, posted on X: "I won my HAVA complaint filed against the Clerk of Ashland County WI at an evidentiary hearing this week." ([post on X](https://x.com/PeterBernegger/status/2131119447738048881)) This is the complainant's own public account of the hearing outcome. It is his summary, not a written Commission order. As of December 10, 2026, the complainant publicly claims victory. The case remains open, and no written decision has been posted. The post lists three violations: no record with an audit capacity, missing results-reporting software, and failure to preserve and transfer the audit record. These correspond to Count One, Count Two and Count Four below. The post also lists a fourth count, recurrence at the November 3, 2026 election, which corresponds to Count Three below. The post says the clerk has to do four things: purchase an EMS, purchase software to read the records, keep all election records in the county, and send a written retention policy to municipal clerks. These four items are not the same as the relief requested in the complaint. Part V asked that the county have the use of the EMS and reporting software, not that it buy them. Part V did not ask that all records stay in the county, and it did not ask for a written retention policy for municipal clerks.
+
 ### The four counts in the complaint
 
 | Count | Allegation | Cited |
